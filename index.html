@@ -116,7 +116,7 @@ const chip=e=>`<span class="chip e-${e}">${ES[e]||e}</span>`;
 
 /* ---------- Catálogos simples (clientes, artículos, materiales, gastos) ---------- */
 const E={
-clientes:{t:'Clientes',s:'cliente',cols:[['nombre','Nombre'],['telefono','Teléfono'],['correo','Correo']],
+clientes:{t:'Clientes',s:'cliente',cols:[['nombre','Nombre'],['telefono','Teléfono'],['notas','Notas']],
  f:[['nombre','Nombre','text',1],['telefono','Teléfono','tel'],['correo','Correo','email'],['notas','Notas','textarea']]},
 articulos:{t:'Artículos',s:'artículo',o:'nombre',asc:1,cols:[['nombre','Nombre'],['categoria','Categoría'],['precio_base','Precio base',mon],['activo','En catálogo',v=>v?'Sí':'No']],
  f:[['nombre','Nombre','text',1],['categoria','Categoría'],['precio_base','Precio base','number'],['descripcion','Descripción','textarea'],['activo','En catálogo','checkbox']]},
